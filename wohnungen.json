@@ -1,35 +1,6 @@
 {
-  "aktualisiert_am": "2026-10-12",
+  "aktualisiert_am": "2026-12-02",
   "wohnungen": [
-    {
-      "id": "KA-3462347473",
-      "titel": "3-Zimmer-Neubauwohnung mit Balkon und Einbauküche",
-      "stadtteil": "Johannstadt-Süd",
-      "adresse": "Holbeinstraße 7, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 77,
-      "nettokaltmiete_eur": 1000,
-      "warmmiete_eur": 1280,
-      "notwendige_personenzahl_nach_kdu_limit": 3,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Aufzug",
-        "Stufenloser Zugang"
-      ],
-      "bewertung": "ausdrücklich geeignet",
-      "anbieter": "von privat",
-      "quelle": "Kleinanzeigen",
-      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-neubauwohnung-mit-balkon-und-einbaukueche/3462347473-203-28644",
-      "abrufdatum": "2026-10-12",
-      "neu": false,
-      "erstmals_gefunden_am": "2026-08-12",
-      "kartenposition": {
-        "breitengrad": 51.0508543,
-        "laengengrad": 13.7618705,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "hinweis": "Stufenloser Zugang und Aufzug sind ausdrücklich genannt. Die individuelle Eignung ist vor Ort zu prüfen."
-    },
     {
       "id": "IS24-170017998",
       "titel": "Gemütliche 1-Zimmer-Wohnung an der Elbe",
@@ -73,7 +44,7 @@
       "anbieter": "iKonzept24",
       "quelle": "ImmoScout24",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/169999122",
-      "abrufdatum": "2026-10-12",
+      "abrufdatum": "2026-12-02",
       "erstmals_gefunden_am": "2026-08-19",
       "kartenposition": {
         "breitengrad": 51.0507489,
@@ -113,110 +84,6 @@
       "hinweis": "Nur temporäres Wohnen für Studierende, Auszubildende oder Praktikant:innen. Ein Aufzug allein belegt keine Barrierefreiheit; stufenloser Zugang und Schwellen sind nicht beschrieben und müssen geprüft werden."
     },
     {
-      "id": "KA-3487247780",
-      "titel": "1Raumwohnung 3.OG",
-      "stadtteil": "Johannstadt",
-      "adresse": "01307 Dresden-Johannstadt (genaue Adresse nicht genannt)",
-      "zimmer": 1,
-      "wohnflaeche_m2": 30,
-      "nettokaltmiete_eur": 285,
-      "warmmiete_eur": 405,
-      "notwendige_personenzahl_nach_kdu_limit": 1,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "stufenloser Zugang",
-        "Aufzug"
-      ],
-      "bewertung": "ausdrücklich geeignet",
-      "anbieter": "von privat",
-      "quelle": "Kleinanzeigen",
-      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/1raumwohnung-3-og/3487247780-203-28644",
-      "abrufdatum": "2026-10-07",
-      "erstmals_gefunden_am": "2026-08-24",
-      "neu": false,
-      "hinweis": "Die genaue Adresse ist im Inserat nicht genannt; deshalb wurde keine Kartenposition geschätzt. Einige Gegenstände sollen nach Wunsch gegen einen fairen Preis übernommen werden."
-    },
-    {
-      "id": "KA-3488117014",
-      "titel": "Helle 2-Zimmer-Dachgeschosswohnung mit Aufzug",
-      "stadtteil": "Johannstadt-Nord",
-      "adresse": "Pfotenhauerstraße 55, 01307 Dresden",
-      "zimmer": 2,
-      "wohnflaeche_m2": 59.45,
-      "nettokaltmiete_eur": 549,
-      "warmmiete_eur": 720,
-      "notwendige_personenzahl_nach_kdu_limit": 2,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Aufzug",
-        "Bad mit Dusche"
-      ],
-      "bewertung": "möglicherweise geeignet",
-      "anbieter": "von privat",
-      "quelle": "Kleinanzeigen",
-      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-dachgeschosswohnung-mit-aufzug-in-dresden/3488117014-203-28644",
-      "abrufdatum": "2026-10-07",
-      "erstmals_gefunden_am": "2026-08-26",
-      "kartenposition": {
-        "breitengrad": 51.0576245,
-        "laengengrad": 13.7713388,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "neu": false,
-      "hinweis": "Aufzug und Dusche sind ausdrücklich genannt. Ein Aufzug allein belegt keine Barrierefreiheit; Stufen und Schwellen sind vor Ort zu prüfen."
-    },
-    {
-      "id": "IS24-169471497",
-      "titel": "Eindrucksvolle 3-Zimmer-Wohnung mit Balkon und Aufzug",
-      "stadtteil": "Johannstadt-Nord",
-      "adresse": "01307 Dresden-Johannstadt-Nord (genaue Adresse nicht genannt)",
-      "zimmer": 3,
-      "wohnflaeche_m2": 85.13,
-      "nettokaltmiete_eur": 1195,
-      "warmmiete_eur": 1612,
-      "notwendige_personenzahl_nach_kdu_limit": 3,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Personenaufzug"
-      ],
-      "bewertung": "möglicherweise geeignet",
-      "anbieter": "Antje Schmidt Immobilien",
-      "quelle": "ImmoScout24",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/169471497",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-09-07",
-      "neu": false,
-      "hinweis": "Ein Aufzug allein belegt keine Barrierefreiheit. Die genaue Adresse wird im Inserat nicht veröffentlicht; deshalb wurde keine Kartenposition geschätzt."
-    },
-    {
-      "id": "KA-3492891538",
-      "titel": "3-Zimmer-Wohnung mit Aufzug in Johannstadt",
-      "stadtteil": "Johannstadt-Süd",
-      "adresse": "Holbeinstraße 54, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 80,
-      "nettokaltmiete_eur": 704,
-      "warmmiete_eur": 980,
-      "notwendige_personenzahl_nach_kdu_limit": 2,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Aufzug"
-      ],
-      "bewertung": "möglicherweise geeignet",
-      "anbieter": "von privat",
-      "quelle": "Kleinanzeigen",
-      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-01307-dresden-altstadt/3492891538-203-28644",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-09-21",
-      "kartenposition": {
-        "breitengrad": 51.0495442,
-        "laengengrad": 13.7681136,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "neu": false,
-      "hinweis": "Ein Aufzug ist ausdrücklich genannt; dies allein belegt keine Barrierefreiheit. Die individuelle Eignung ist vor Ort zu prüfen."
-    },
-    {
       "id": "KA-3436865823",
       "titel": "Singlewohnung in Elbnähe mit stufenlosem Zugang",
       "stadtteil": "Johannstadt-Nord",
@@ -247,158 +114,14 @@
       "hinweis": "Stufenloser Zugang und Aufzug sind ausdrücklich genannt. Die Dusche ist nicht als bodengleich beschrieben; die individuelle Eignung ist vor Ort zu prüfen."
     },
     {
-      "id": "KA-3507017582",
-      "titel": "Großzügige helle 4-Zimmer-Wohnung mit Aufzug",
-      "stadtteil": "Johannstadt-Nord",
-      "adresse": "Bönischplatz 11, 01307 Dresden",
-      "zimmer": 4,
-      "wohnflaeche_m2": 127.79,
-      "nettokaltmiete_eur": 1220,
-      "warmmiete_eur": 1780,
-      "notwendige_personenzahl_nach_kdu_limit": 3,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Aufzug",
-        "Gästebad mit Dusche"
-      ],
-      "bewertung": "möglicherweise geeignet",
-      "anbieter": "Drecasa GmbH",
-      "quelle": "Kleinanzeigen",
-      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegig-helle-4-zimmer-wohnung/3507017582-203-28644",
-      "abrufdatum": "2026-10-07",
-      "erstmals_gefunden_am": "2026-09-21",
-      "kartenposition": {
-        "breitengrad": 51.0558864,
-        "laengengrad": 13.7626156,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "neu": false,
-      "hinweis": "Aufzug und Dusche sind ausdrücklich genannt; dies allein belegt keine Barrierefreiheit. Die individuelle Eignung ist vor Ort zu prüfen."
-    },
-    {
-      "id": "IS24-170987430",
-      "titel": "Uni-Klinik & Elbe ganz nah: moderne 2-Zimmer-Wohnung mit Südbalkon, Lift & Tiefgarage",
-      "stadtteil": "Johannstadt-Süd",
-      "adresse": "Dürerstraße 104, 01307 Dresden",
-      "zimmer": 2,
-      "wohnflaeche_m2": 57.82,
-      "nettokaltmiete_eur": 845,
-      "warmmiete_eur": 1042,
-      "notwendige_personenzahl_nach_kdu_limit": 2,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Personenaufzug",
-        "Bad mit Dusche"
-      ],
-      "bewertung": "möglicherweise geeignet",
-      "anbieter": "iKonzept24",
-      "quelle": "ImmoScout24",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/170987430",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-09-28",
-      "kartenposition": {
-        "breitengrad": 51.0507489,
-        "laengengrad": 13.7746825,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "neu": false,
-      "hinweis": "Aufzug und Dusche sind ausdrücklich genannt. Ein Aufzug allein belegt keine Barrierefreiheit; Zugang und Schwellen müssen geprüft werden."
-    },
-    {
-      "id": "IS24-149366800",
-      "titel": "2 Balkone – 2 Bäder // perfekter Grundriss",
-      "stadtteil": "Johannstadt-Süd",
-      "adresse": "Dürerstraße 102, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 89.06,
-      "nettokaltmiete_eur": 1295,
-      "warmmiete_eur": 1597,
-      "notwendige_personenzahl_nach_kdu_limit": 3,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Personenaufzug"
-      ],
-      "bewertung": "möglicherweise geeignet",
-      "anbieter": "iKonzept24",
-      "quelle": "ImmoScout24",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/149366800",
-      "abrufdatum": "2026-10-07",
-      "erstmals_gefunden_am": "2026-09-28",
-      "kartenposition": {
-        "breitengrad": 51.0507598,
-        "laengengrad": 13.7742128,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "neu": false,
-      "hinweis": "Ein Aufzug allein belegt keine Barrierefreiheit; Zugang, Schwellen und Badausführung müssen geprüft werden."
-    },
-    {
-      "id": "IS24-171119761",
-      "titel": "Etwas Besonderes: weitläufige 3-Zimmer-Wohnung mit Balkon",
-      "stadtteil": "Johannstadt-Süd",
-      "adresse": "Holbeinstraße 50, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 78.81,
-      "nettokaltmiete_eur": 687.22,
-      "warmmiete_eur": 963.22,
-      "notwendige_personenzahl_nach_kdu_limit": 2,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Barrierearmes Gebäude",
-        "Aufzug"
-      ],
-      "bewertung": "ausdrücklich geeignet",
-      "anbieter": "Vonovia Kundenservice GmbH",
-      "quelle": "ImmoScout24",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/171119761",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-09-28",
-      "kartenposition": {
-        "breitengrad": 51.049735,
-        "laengengrad": 13.7670319,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "neu": false,
-      "hinweis": "Das Gebäude wird ausdrücklich als barrierearm beschrieben und verfügt über einen Aufzug. Die individuelle Eignung ist vor Ort zu prüfen."
-    },
-    {
-      "id": "IS24-171176079",
-      "titel": "Reinkommen und Wohlfühlen: familienfreundliche 3-Zimmer-Wohnung mit Balkon",
-      "stadtteil": "Johannstadt-Süd",
-      "adresse": "Holbeinstraße 42, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 78.81,
-      "nettokaltmiete_eur": 724.26,
-      "warmmiete_eur": 999.26,
-      "notwendige_personenzahl_nach_kdu_limit": 2,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Barrierearmes Gebäude",
-        "Aufzug"
-      ],
-      "bewertung": "ausdrücklich geeignet",
-      "anbieter": "Vonovia Kundenservice GmbH",
-      "quelle": "ImmoScout24",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/171176079",
-      "abrufdatum": "2026-10-07",
-      "erstmals_gefunden_am": "2026-09-28",
-      "kartenposition": {
-        "breitengrad": 51.0499616,
-        "laengengrad": 13.7657065,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "neu": false,
-      "hinweis": "Das Gebäude wird ausdrücklich als barrierearm beschrieben und verfügt über einen Aufzug. Die individuelle Eignung ist vor Ort zu prüfen."
-    },
-    {
       "id": "IS24-170609322",
-      "titel": "Großzügige helle 4-Zimmer-Wohnung im Wohn- und Geschäftshaus",
+      "titel": "Großzügige 4-Zimmer-Wohnung mit Einbauküche und zwei Bädern",
       "stadtteil": "Johannstadt-Nord",
       "adresse": "Bönischplatz 11, 01307 Dresden",
       "zimmer": 4,
       "wohnflaeche_m2": 127.79,
-      "nettokaltmiete_eur": 1220,
-      "warmmiete_eur": 1780,
+      "nettokaltmiete_eur": 1150,
+      "warmmiete_eur": 1710,
       "notwendige_personenzahl_nach_kdu_limit": 3,
       "wbs": "unklar",
       "barriereangaben": [
@@ -409,7 +132,7 @@
       "anbieter": "Drecasa GmbH",
       "quelle": "ImmoScout24",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/170609322",
-      "abrufdatum": "2026-10-12",
+      "abrufdatum": "2026-12-02",
       "erstmals_gefunden_am": "2026-09-30",
       "kartenposition": {
         "breitengrad": 51.0558594,
@@ -479,34 +202,6 @@
       "hinweis": "Erdgeschosslage und Dusche sind ausdrücklich genannt. Ein stufenloser Zugang und die Ausführung der Dusche sind nicht beschrieben."
     },
     {
-      "id": "KA-3495328811",
-      "titel": "3-Raum-Wohnung mit Balkon und Aufzug",
-      "stadtteil": "Johannstadt-Süd",
-      "adresse": "Gerokstraße 24, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 80.9,
-      "nettokaltmiete_eur": 700,
-      "warmmiete_eur": 955,
-      "notwendige_personenzahl_nach_kdu_limit": 2,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Aufzug"
-      ],
-      "bewertung": "möglicherweise geeignet",
-      "anbieter": "HOMMEL Management GmbH",
-      "quelle": "Kleinanzeigen",
-      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/tolle-3-raumwohnung-mit-balkon/3495328811-203-28644",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-10-07",
-      "kartenposition": {
-        "breitengrad": 51.0527335,
-        "laengengrad": 13.7660245,
-        "genauigkeit": "Adresse hausnummerngenau gefunden"
-      },
-      "neu": false,
-      "hinweis": "Ein Aufzug ist ausdrücklich genannt. Ein Aufzug allein gilt nicht als Nachweis für Barrierefreiheit; Zugang und Wohnung müssen geprüft werden."
-    },
-    {
       "id": "KA-3528527424",
       "titel": "Möblierte 1-Raum-Wohnung im Neubau mit Aufzug",
       "stadtteil": "Johannstadt-Nord",
@@ -553,95 +248,6 @@
       "hinweis": "Ein Aufzug ist ausdrücklich genannt. Das Inserat nennt ein zehnstöckiges Gebäude; Hausnummer, stufenloser Zugang und weitere Barrierefreiheitsmerkmale sind nicht beschrieben."
     },
     {
-      "id": "IS24-171667339",
-      "titel": "3-Raum-Wohnung im ausdrücklich barrierefreien Gebäude",
-      "stadtteil": "Johannstadt-Nord",
-      "adresse": "Pfotenhauerstraße 16, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 77.98,
-      "nettokaltmiete_eur": 634.76,
-      "warmmiete_eur": 907.76,
-      "notwendige_personenzahl_nach_kdu_limit": 2,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Barrierefreies Gebäude",
-        "Aufzug"
-      ],
-      "bewertung": "ausdrücklich geeignet",
-      "anbieter": "Vonovia Kundenservice GmbH",
-      "quelle": "ImmoScout24",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/171667339",
-      "abrufdatum": "2026-10-12",
-      "neu": true,
-      "erstmals_gefunden_am": "2026-10-12",
-      "hinweis": "Das Gebäude wird ausdrücklich als barrierefrei beschrieben; ein Aufzug ist vorhanden. Die Wohnung liegt im 9. Obergeschoss.",
-      "kartenposition": {
-        "breitengrad": 51.0551704,
-        "laengengrad": 13.7628771,
-        "genauigkeit": "Hausnummer gefunden"
-      }
-    },
-    {
-      "id": "IS24-171666645",
-      "titel": "Barrierefreie 2-Zimmer-Wohnung mit stufenlosem Zugang",
-      "stadtteil": "Johannstadt-Nord",
-      "adresse": "Pfotenhauerstraße 5, 01307 Dresden",
-      "zimmer": 2,
-      "wohnflaeche_m2": 55.74,
-      "nettokaltmiete_eur": 515.6,
-      "warmmiete_eur": 710.6,
-      "notwendige_personenzahl_nach_kdu_limit": 2,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "barrierefrei",
-        "barrierearmes Gebäude",
-        "stufenloser Zugang",
-        "Aufzug"
-      ],
-      "bewertung": "ausdrücklich geeignet",
-      "anbieter": "Vonovia Kundenservice GmbH",
-      "quelle": "ImmoScout24",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/171666645",
-      "abrufdatum": "2026-10-12",
-      "neu": true,
-      "erstmals_gefunden_am": "2026-10-12",
-      "hinweis": "Barrierefreiheit, ein barrierearmes Gebäude, stufenloser Zugang und Aufzug sind ausdrücklich genannt.",
-      "kartenposition": {
-        "breitengrad": 51.0562427,
-        "laengengrad": 13.7643533,
-        "genauigkeit": "Hausnummer gefunden"
-      }
-    },
-    {
-      "id": "IS24-149469292",
-      "titel": "Barrierefreie 3-Zimmer-Wohnung mit Aufzug",
-      "stadtteil": "Johannstadt-Nord",
-      "adresse": "Gerokstraße 11/13, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 75.69,
-      "nettokaltmiete_eur": 1090,
-      "warmmiete_eur": 1362,
-      "notwendige_personenzahl_nach_kdu_limit": 3,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "barrierefrei",
-        "Aufzug"
-      ],
-      "bewertung": "zu prüfen",
-      "anbieter": "CRESCO REAL ESTATE GmbH",
-      "quelle": "ImmoScout24",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/149469292",
-      "abrufdatum": "2026-10-12",
-      "neu": true,
-      "erstmals_gefunden_am": "2026-10-12",
-      "hinweis": "Der Inseratstitel nennt Barrierefreiheit und ein Aufzug ist vorhanden; die Detailkennzeichnung des Portals ist dazu widersprüchlich. Vor Ort prüfen.",
-      "kartenposition": {
-        "breitengrad": 51.0537389,
-        "laengengrad": 13.7610250,
-        "genauigkeit": "Adresse Gerokstraße 11 gefunden"
-      }
-    },
-    {
       "id": "KA-3507192592",
       "titel": "3-Raum-Wohnung mit Aufzug in Johannstadt",
       "stadtteil": "Johannstadt",
@@ -660,69 +266,209 @@
       "quelle": "Kleinanzeigen",
       "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-3-raum-wohnung-johannstadt/3507192592-203-28644",
       "abrufdatum": "2026-10-12",
-      "neu": true,
+      "neu": false,
       "erstmals_gefunden_am": "2026-10-12",
       "hinweis": "Ein Aufzug ist ausdrücklich genannt. Ein Aufzug allein belegt keine Barrierefreiheit; genaue Adresse und Zugang sind zu prüfen."
     },
     {
-      "id": "GCP-5037-00268-005-0064",
-      "titel": "Barrierearme 2-Zimmer-Wohnung mit Aufzug",
-      "stadtteil": "Gorbitz",
-      "adresse": "Harthaer Straße 64, 01169 Dresden",
-      "zimmer": 2,
-      "wohnflaeche_m2": 57,
-      "nettokaltmiete_eur": 365.8,
-      "warmmiete_eur": 560.8,
-      "notwendige_personenzahl_nach_kdu_limit": 1,
+      "id": "IW-80dc43e7-8ba0-422f-896b-3457cb56a861",
+      "titel": "3-Zimmer-Wohnung mit Balkon und Aufzug",
+      "stadtteil": "Johannstadt-Süd",
+      "adresse": "Holbeinstraße 48, 01307 Dresden",
+      "zimmer": 3,
+      "wohnflaeche_m2": 78.81,
+      "nettokaltmiete_eur": 744.75,
+      "warmmiete_eur": 1020.75,
+      "notwendige_personenzahl_nach_kdu_limit": 2,
       "wbs": "unklar",
       "barriereangaben": [
-        "barrierearmer Zugang",
-        "barrierearme Innenräume",
-        "Aufzug"
+        "Barrierefrei",
+        "Personenaufzug",
+        "seniorengerecht"
       ],
       "bewertung": "ausdrücklich geeignet",
-      "anbieter": "Grand City Property",
-      "quelle": "GCP",
-      "direkte_inserats_url": "https://www.grandcityproperty.de/wohnungssuche/dresden/harthaer-strasse-64/5037_00268_005_0064",
-      "abrufdatum": "2026-10-12",
+      "anbieter": "Vonovia Kundenservice GmbH",
+      "quelle": "Immowelt",
+      "direkte_inserats_url": "https://www.immowelt.de/expose/80dc43e7-8ba0-422f-896b-3457cb56a861",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
       "neu": true,
-      "erstmals_gefunden_am": "2026-10-12",
-      "hinweis": "Barrierearmer Zugang, barrierearme Gestaltung der Innenräume und Personenaufzug sind ausdrücklich genannt.",
+      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
       "kartenposition": {
-        "breitengrad": 51.0485621,
-        "laengengrad": 13.6531432,
+        "breitengrad": 51.0497916,
+        "laengengrad": 13.7667005,
         "genauigkeit": "Hausnummer gefunden"
       }
     },
     {
-      "id": "GCP-5131-00447-005-0046",
-      "titel": "Barrierearme 3-Zimmer-Erdgeschosswohnung mit Aufzug",
-      "stadtteil": "Gorbitz-Nord",
-      "adresse": "Hagebuttenweg 9, 01169 Dresden",
+      "id": "IW-3b3391b3-a032-46ac-8429-1bbc505fa7ca",
+      "titel": "2-Zimmer-Wohnung mit Aufzug im 14. Obergeschoss",
+      "stadtteil": "Johannstadt-Süd",
+      "adresse": "Holbeinstraße 58, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 56.36,
+      "nettokaltmiete_eur": 468.92,
+      "warmmiete_eur": 665.92,
+      "notwendige_personenzahl_nach_kdu_limit": 2,
+      "wbs": "unklar",
+      "barriereangaben": [
+        "Barrierefrei",
+        "Personenaufzug",
+        "seniorengerecht"
+      ],
+      "bewertung": "ausdrücklich geeignet",
+      "anbieter": "Vonovia Kundenservice GmbH",
+      "quelle": "Immowelt",
+      "direkte_inserats_url": "https://www.immowelt.de/expose/3b3391b3-a032-46ac-8429-1bbc505fa7ca",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
+      "kartenposition": {
+        "breitengrad": 51.0491104,
+        "laengengrad": 13.7691195,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "IW-115a3c50-18f7-4e50-9911-c26c6da46cd5",
+      "titel": "2-Zimmer-Dachgeschosswohnung mit Aufzug",
+      "stadtteil": "Johannstadt-Nord",
+      "adresse": "01307 Dresden-Johannstadt-Nord (genaue Adresse nicht genannt)",
+      "zimmer": 2,
+      "wohnflaeche_m2": 47.36,
+      "nettokaltmiete_eur": 625,
+      "warmmiete_eur": 852,
+      "notwendige_personenzahl_nach_kdu_limit": 2,
+      "wbs": "unklar",
+      "barriereangaben": [
+        "Personenaufzug"
+      ],
+      "bewertung": "möglicherweise geeignet",
+      "anbieter": "Antje Schmidt Immobilien",
+      "quelle": "Immowelt",
+      "direkte_inserats_url": "https://www.immowelt.de/expose/115a3c50-18f7-4e50-9911-c26c6da46cd5",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen."
+    },
+    {
+      "id": "IS24-151155603",
+      "titel": "3-Zimmer-Dachgeschosswohnung im Quartier MEIN GUENTZ",
+      "stadtteil": "Johannstadt-Nord",
+      "adresse": "Elisenstraße 27, 01307 Dresden",
+      "zimmer": 3,
+      "wohnflaeche_m2": 75.05,
+      "nettokaltmiete_eur": 1098,
+      "warmmiete_eur": 1368,
+      "notwendige_personenzahl_nach_kdu_limit": 3,
+      "wbs": "unklar",
+      "barriereangaben": [
+        "Personenaufzug"
+      ],
+      "bewertung": "möglicherweise geeignet",
+      "anbieter": "DIVARES GmbH & Co. KG",
+      "quelle": "ImmoScout24",
+      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/151155603",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
+      "kartenposition": {
+        "breitengrad": 51.0540667,
+        "laengengrad": 13.7611883,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "KA-3581845939",
+      "titel": "2-Zimmer-Wohnung mit Aufzug und superflacher Dusche",
+      "stadtteil": "Johannstadt-Süd",
+      "adresse": "Holbeinstraße 52, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 49.51,
+      "nettokaltmiete_eur": 493,
+      "warmmiete_eur": 666,
+      "notwendige_personenzahl_nach_kdu_limit": 2,
+      "wbs": "unklar",
+      "barriereangaben": [
+        "Barrierearmes Gebäude",
+        "Aufzug",
+        "Superflache Dusche"
+      ],
+      "bewertung": "ausdrücklich geeignet",
+      "anbieter": "Vonovia SE",
+      "quelle": "Kleinanzeigen",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/schoener-wohnen-praktische-2-zimmer-wohnung-mit-balkon-und-dusche/3581845939-203-28644",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
+      "kartenposition": {
+        "breitengrad": 51.0496023,
+        "laengengrad": 13.7677818,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "GCP-5131-00451-001-0001",
+      "titel": "Barrierearme 3-Zimmer-Wohnung im Erdgeschoss",
+      "stadtteil": "Gorbitz-Süd",
+      "adresse": "Altgorbitzer Ring 10, 01169 Dresden",
       "zimmer": 3,
       "wohnflaeche_m2": 64,
-      "nettokaltmiete_eur": 426.11,
-      "warmmiete_eur": 575.11,
+      "nettokaltmiete_eur": 441.53,
+      "warmmiete_eur": 619.53,
       "notwendige_personenzahl_nach_kdu_limit": 1,
       "wbs": "unklar",
       "barriereangaben": [
         "barrierearmer Zugang",
         "barrierearme Innenräume",
-        "Aufzug",
-        "Erdgeschoss"
+        "Personenaufzug"
       ],
       "bewertung": "ausdrücklich geeignet",
       "anbieter": "Grand City Property",
       "quelle": "GCP",
-      "direkte_inserats_url": "https://www.grandcityproperty.de/wohnungssuche/dresden/hagebuttenweg-9/5131_00447_005_0046",
-      "abrufdatum": "2026-10-12",
+      "direkte_inserats_url": "https://www.grandcityproperty.de/mieten/wohnungssuche/dresden/altgorbitzer-ring-10/5131_00451_001_0001",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
       "neu": true,
-      "erstmals_gefunden_am": "2026-10-12",
-      "hinweis": "Erdgeschosslage, barrierearmer Zugang, barrierearme Gestaltung der Innenräume und Personenaufzug sind ausdrücklich genannt.",
+      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
       "kartenposition": {
-        "breitengrad": 51.0500156,
-        "laengengrad": 13.6558095,
+        "breitengrad": 51.0415802,
+        "laengengrad": 13.6666166,
         "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "KA-3555342622",
+      "titel": "2-Zimmer-Wohnung mit Terrasse",
+      "stadtteil": "Johannstadt-Süd",
+      "adresse": "Holbeinstraße 7, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 74.27,
+      "nettokaltmiete_eur": 844,
+      "warmmiete_eur": 1099,
+      "notwendige_personenzahl_nach_kdu_limit": 2,
+      "wbs": "unklar",
+      "barriereangaben": [
+        "Barrierearmes Gebäude",
+        "Aufzug",
+        "Bodengleiche Dusche"
+      ],
+      "bewertung": "ausdrücklich geeignet",
+      "anbieter": "Vonovia SE",
+      "quelle": "Kleinanzeigen",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-terrasse-und-einbaukueche/3555342622-203-28644",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "hinweis": "Hochparterre, barrierearmes Gebäude und bodengleiche Dusche ausdrücklich genannt; Zugang vor Ort prüfen.",
+      "kartenposition": {
+        "breitengrad": 51.0508543,
+        "laengengrad": 13.7618705,
+        "genauigkeit": "Adresse gefunden"
       }
     }
   ]

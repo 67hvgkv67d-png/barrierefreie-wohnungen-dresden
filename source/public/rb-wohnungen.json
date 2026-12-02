@@ -1,5 +1,5 @@
 {
-  "aktualisiert_am": "2026-10-12",
+  "aktualisiert_am": "2026-12-02",
   "suchradius_hinweis": "Johannstadt vollständig; ergänzend Angebote in etwa 15 Minuten Fußweg um Eibenstocker Straße 105, Niedersedlitzer Platz und Lauensteiner Straße 40. Gehzeiten sind Orientierungswerte und vor einer Bewerbung zu prüfen.",
   "wohnungen": [
     {
@@ -44,47 +44,6 @@
       "neu": false
     },
     {
-      "id": "RB-IS24-171106418",
-      "titel": "Charmante Dachgeschosswohnung in attraktiver Dresdner Lage",
-      "suchbereich": "Johannstadt",
-      "adresse": "01309 Dresden-Johannstadt-Süd (genaue Adresse nicht genannt)",
-      "zimmer": 2,
-      "wohnflaeche_m2": 51,
-      "nettokaltmiete_eur": 719,
-      "warmmiete_eur": 869,
-      "bewertung": "eher passend",
-      "begruendung": "Die Wohnung liegt ausdrücklich im Dachgeschoss, in der obersten Etage 3 von 3. Damit befindet sich keine Wohnung darüber. Angaben zu Mietparteien, angrenzenden Wohnungen und Schallschutz fehlen.",
-      "anzahl_wohnungen_mietparteien": "nicht genannt",
-      "wohn_und_geschaeftshaus": "unklar",
-      "gewerbeeinheiten": [
-        "nicht genannt"
-      ],
-      "lage_im_gebaeude": "Dachgeschoss, 3. Etage von 3",
-      "eigener_separater_eingang": "nicht genannt",
-      "direkt_angrenzende_wohnungen": "nicht genannt",
-      "schallschutz_ruhezonen": [
-        "nicht genannt"
-      ],
-      "positive_merkmale": [
-        "Dachgeschoss",
-        "oberste Etage; keine Wohnung darüber"
-      ],
-      "pruefhinweise": [
-        "genaue Adresse nicht genannt",
-        "Zahl der Mietparteien nicht genannt",
-        "direkt angrenzende Wohnungen nicht genannt",
-        "Schallschutz nicht genannt"
-      ],
-      "anbieter": "ARGO Residential GmbH & Co. KG",
-      "quelle": "ImmoScout24",
-      "kontakt": "Kontaktformular im Originalinserat",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/171106418",
-      "status": "aktiv; bezugsfrei ab Januar 2027",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-09-28",
-      "neu": false
-    },
-    {
       "id": "RB-IS24-139664020",
       "titel": "Apartment im Wohn- und Geschäftsquartier MEIN GUENTZ",
       "suchbereich": "Johannstadt",
@@ -103,7 +62,7 @@
         "Bäckerei Schwerdtner",
         "TUI-Reisecenter"
       ],
-      "lage_im_gebaeude": "2. Etage von 7",
+      "lage_im_gebaeude": "2. von 7 Geschossen",
       "eigener_separater_eingang": "nicht genannt",
       "direkt_angrenzende_wohnungen": "nicht genannt",
       "schallschutz_ruhezonen": [
@@ -126,7 +85,7 @@
       "kontakt": "Kontaktformular im Originalinserat",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/139664020",
       "status": "aktiv; bezugsfrei ab 01.11.2026",
-      "abrufdatum": "2026-10-12",
+      "abrufdatum": "2026-12-02",
       "erstmals_gefunden_am": "2026-09-28",
       "kartenposition": {
         "breitengrad": 51.0538861,
@@ -136,60 +95,14 @@
       "neu": false
     },
     {
-      "id": "RB-IS24-122953235",
-      "titel": "Möblierte 1-Zimmer-Wohnung mit Balkon und Stellplatz",
-      "suchbereich": "Johannstadt",
-      "adresse": "Pfotenhauerstraße 111, 01307 Dresden",
-      "zimmer": 1,
-      "wohnflaeche_m2": 48,
-      "nettokaltmiete_eur": 470,
-      "warmmiete_eur": 560,
-      "bewertung": "zu prüfen",
-      "begruendung": "Das Inserat nennt ein gepflegtes Wohnhaus, aber keine der besonders konfliktarmen Gebäudeformen. Zahl der Mietparteien, angrenzende Wohnungen, Eingangssituation und Schallschutz sind nicht beschrieben.",
-      "anzahl_wohnungen_mietparteien": "nicht genannt",
-      "wohn_und_geschaeftshaus": "unklar",
-      "gewerbeeinheiten": [
-        "nicht genannt"
-      ],
-      "lage_im_gebaeude": "Etagenwohnung; genaue Etage nicht genannt",
-      "eigener_separater_eingang": "nicht genannt",
-      "direkt_angrenzende_wohnungen": "nicht genannt",
-      "schallschutz_ruhezonen": [
-        "nicht genannt"
-      ],
-      "positive_merkmale": [
-        "Wohnhaus Baujahr 1996",
-        "Balkon"
-      ],
-      "pruefhinweise": [
-        "Zahl der Mietparteien nicht genannt",
-        "direkt angrenzende Wohnungen nicht genannt",
-        "Eingangssituation nicht genannt",
-        "Schallschutz nicht genannt"
-      ],
-      "anbieter": "von privat",
-      "quelle": "ImmoScout24",
-      "kontakt": "Kontakt über Originalinserat",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/122953235",
-      "status": "aktiv",
-      "abrufdatum": "2026-10-07",
-      "erstmals_gefunden_am": "2026-09-28",
-      "kartenposition": {
-        "breitengrad": 51.059597,
-        "laengengrad": 13.7852376,
-        "genauigkeit": "Adresse gefunden"
-      },
-      "neu": false
-    },
-    {
       "id": "RB-IS24-170609322",
-      "titel": "Großzügige 4-Zimmer-Wohnung im Wohn- und Geschäftshaus",
+      "titel": "Großzügige 4-Zimmer-Wohnung mit Einbauküche und zwei Bädern",
       "suchbereich": "Johannstadt",
       "adresse": "Bönischplatz 11, 01307 Dresden",
       "zimmer": 4,
       "wohnflaeche_m2": 127.79,
-      "nettokaltmiete_eur": 1220,
-      "warmmiete_eur": 1780,
+      "nettokaltmiete_eur": 1150,
+      "warmmiete_eur": 1710,
       "bewertung": "eher passend",
       "begruendung": "Das Inserat bezeichnet das Gebäude ausdrücklich als Wohn- und Geschäftshaus. Am Standort sind öffentlich Büro- und Beratungsnutzungen ausgewiesen; das spricht für gemischte, überwiegend tagsüber genutzte Bereiche. Zahl der Mietparteien, direkte Nachbarwohnungen und Schallschutz bleiben offen.",
       "anzahl_wohnungen_mietparteien": "nicht genannt",
@@ -219,7 +132,7 @@
       "kontakt": "Kontaktformular im Originalinserat",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/170609322",
       "status": "aktiv",
-      "abrufdatum": "2026-10-12",
+      "abrufdatum": "2026-12-02",
       "erstmals_gefunden_am": "2026-09-30",
       "kartenposition": {
         "breitengrad": 51.0558594,
@@ -266,7 +179,7 @@
       "kontakt": "Kontakt über Originalinserat",
       "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/wohnung-4-5-zimmer-neubau-inkl-einbaukueche/3500389340-203-28644",
       "status": "aktiv",
-      "abrufdatum": "2026-10-12",
+      "abrufdatum": "2026-12-02",
       "erstmals_gefunden_am": "2026-10-05",
       "neu": false
     },
@@ -357,51 +270,6 @@
       "kartenposition": {
         "breitengrad": 51.0515585,
         "laengengrad": 13.7669948,
-        "genauigkeit": "Adresse hausnummerngenau gefunden"
-      },
-      "neu": false
-    },
-    {
-      "id": "RB-KA-3495328811",
-      "titel": "3-Raum-Wohnung in Wohnanlage",
-      "suchbereich": "Johannstadt",
-      "adresse": "Gerokstraße 24, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 80.9,
-      "nettokaltmiete_eur": 700,
-      "warmmiete_eur": 955,
-      "bewertung": "zu prüfen",
-      "begruendung": "Das Inserat nennt eine gepflegte Wohnanlage und die Lage im 5. Obergeschoss. Für ein konfliktarmes Umfeld fehlen Angaben zu Größe des Hauses, angrenzenden Wohnungen, separatem Eingang und Schallschutz.",
-      "anzahl_wohnungen_mietparteien": "nicht genannt",
-      "wohn_und_geschaeftshaus": "unklar",
-      "gewerbeeinheiten": [
-        "nicht genannt"
-      ],
-      "lage_im_gebaeude": "5. Obergeschoss",
-      "eigener_separater_eingang": "nicht genannt",
-      "direkt_angrenzende_wohnungen": "nicht genannt",
-      "schallschutz_ruhezonen": [
-        "ruhige Wohnatmosphäre im Inserat beschrieben"
-      ],
-      "positive_merkmale": [
-        "ruhige Wohnatmosphäre laut Inserat"
-      ],
-      "pruefhinweise": [
-        "Wohnanlage kann viele Mietparteien umfassen",
-        "direkt angrenzende Wohnungen nicht genannt",
-        "Eingangssituation nicht genannt",
-        "Schallschutz nicht genannt"
-      ],
-      "anbieter": "HOMMEL Management GmbH",
-      "quelle": "Kleinanzeigen",
-      "kontakt": "Kontaktformular im Originalinserat",
-      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/tolle-3-raumwohnung-mit-balkon/3495328811-203-28644",
-      "status": "aktiv",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-10-07",
-      "kartenposition": {
-        "breitengrad": 51.0527335,
-        "laengengrad": 13.7660245,
         "genauigkeit": "Adresse hausnummerngenau gefunden"
       },
       "neu": false
@@ -534,143 +402,6 @@
       "neu": false
     },
     {
-      "id": "RB-IS24-171667339",
-      "titel": "3-Raum-Wohnung im 9. Obergeschoss",
-      "suchbereich": "Johannstadt",
-      "adresse": "Pfotenhauerstraße 16, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 77.98,
-      "nettokaltmiete_eur": 634.76,
-      "warmmiete_eur": 907.76,
-      "bewertung": "zu prüfen",
-      "begruendung": "Die Wohnung liegt im 9. Obergeschoss eines Gebäudes von 1973. Konfliktreduzierende Gebäudemerkmale, Zahl der Mietparteien und Schallschutz sind nicht genannt.",
-      "anzahl_wohnungen_mietparteien": "nicht genannt",
-      "wohn_und_geschaeftshaus": "unklar",
-      "gewerbeeinheiten": [
-        "nicht genannt"
-      ],
-      "lage_im_gebaeude": "9. Obergeschoss",
-      "eigener_separater_eingang": "nicht genannt",
-      "direkt_angrenzende_wohnungen": "nicht genannt",
-      "schallschutz_ruhezonen": [
-        "Isolierverglasung genannt"
-      ],
-      "positive_merkmale": [
-        "Isolierverglasung"
-      ],
-      "pruefhinweise": [
-        "Gebäudegröße und Zahl der Mietparteien nicht genannt",
-        "direkt angrenzende Wohnungen nicht genannt",
-        "Eingangssituation nicht genannt"
-      ],
-      "anbieter": "Vonovia Kundenservice GmbH",
-      "quelle": "ImmoScout24",
-      "kontakt": "Kontakt über Originalinserat",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/171667339",
-      "status": "aktiv",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-10-12",
-      "neu": true,
-      "kartenposition": {
-        "breitengrad": 51.0551704,
-        "laengengrad": 13.7628771,
-        "genauigkeit": "Hausnummer gefunden"
-      }
-    },
-    {
-      "id": "RB-IS24-171666645",
-      "titel": "2-Zimmer-Wohnung im 3. Obergeschoss",
-      "suchbereich": "Johannstadt",
-      "adresse": "Pfotenhauerstraße 5, 01307 Dresden",
-      "zimmer": 2,
-      "wohnflaeche_m2": 55.74,
-      "nettokaltmiete_eur": 515.6,
-      "warmmiete_eur": 710.6,
-      "bewertung": "zu prüfen",
-      "begruendung": "Zur Konfliktarmut des Gebäudes werden keine belastbaren Angaben gemacht. Positiv ist die ausdrücklich genannte Isolierverglasung.",
-      "anzahl_wohnungen_mietparteien": "nicht genannt",
-      "wohn_und_geschaeftshaus": "unklar",
-      "gewerbeeinheiten": [
-        "nicht genannt"
-      ],
-      "lage_im_gebaeude": "3. Obergeschoss",
-      "eigener_separater_eingang": "nicht genannt",
-      "direkt_angrenzende_wohnungen": "nicht genannt",
-      "schallschutz_ruhezonen": [
-        "Isolierverglasung genannt"
-      ],
-      "positive_merkmale": [
-        "Isolierverglasung"
-      ],
-      "pruefhinweise": [
-        "Gebäudegröße und Zahl der Mietparteien nicht genannt",
-        "direkt angrenzende Wohnungen nicht genannt",
-        "Eingangssituation nicht genannt"
-      ],
-      "anbieter": "Vonovia Kundenservice GmbH",
-      "quelle": "ImmoScout24",
-      "kontakt": "Kontakt über Originalinserat",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/171666645",
-      "status": "aktiv",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-10-12",
-      "neu": true,
-      "kartenposition": {
-        "breitengrad": 51.0562427,
-        "laengengrad": 13.7643533,
-        "genauigkeit": "Hausnummer gefunden"
-      }
-    },
-    {
-      "id": "RB-IS24-149469292",
-      "titel": "Wohnung im gemischt genutzten Quartier MEIN GUENTZ",
-      "suchbereich": "Johannstadt",
-      "adresse": "Gerokstraße 11/13, 01307 Dresden",
-      "zimmer": 3,
-      "wohnflaeche_m2": 75.69,
-      "nettokaltmiete_eur": 1090,
-      "warmmiete_eur": 1362,
-      "bewertung": "eher passend",
-      "begruendung": "Das Inserat nennt eine Mischung aus Wohnen und tagsüber genutztem Gewerbe sowie begrünte Ruhezonen. Die Wohnung liegt jedoch im 3. Obergeschoss eines sechsgeschossigen Gebäudes.",
-      "anzahl_wohnungen_mietparteien": "nicht genannt",
-      "wohn_und_geschaeftshaus": "ja",
-      "gewerbeeinheiten": [
-        "REWE-Supermarkt",
-        "Drogerie",
-        "Bäckerei",
-        "Reisecenter"
-      ],
-      "lage_im_gebaeude": "3. Obergeschoss von 6",
-      "eigener_separater_eingang": "nicht genannt",
-      "direkt_angrenzende_wohnungen": "nicht genannt",
-      "schallschutz_ruhezonen": [
-        "begrünte Ruhezonen im Innenbereich genannt"
-      ],
-      "positive_merkmale": [
-        "gemischte Nutzung",
-        "tagsüber genutzte Gewerbeeinheiten",
-        "begrünte Ruhezonen"
-      ],
-      "pruefhinweise": [
-        "Zahl der Mietparteien nicht genannt",
-        "direkt angrenzende Wohnungen nicht genannt",
-        "Eingangssituation nicht genannt"
-      ],
-      "anbieter": "CRESCO REAL ESTATE GmbH",
-      "quelle": "ImmoScout24",
-      "kontakt": "Kontakt über Originalinserat",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/149469292",
-      "status": "aktiv",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-10-12",
-      "neu": true,
-      "kartenposition": {
-        "breitengrad": 51.0537389,
-        "laengengrad": 13.7610250,
-        "genauigkeit": "Adresse Gerokstraße 11 gefunden"
-      }
-    },
-    {
       "id": "RB-IS24-171416476",
       "titel": "4-Raum-Wohnung im Jugendstilhaus",
       "suchbereich": "Johannstadt",
@@ -707,55 +438,10 @@
       "status": "aktiv",
       "abrufdatum": "2026-10-12",
       "erstmals_gefunden_am": "2026-10-12",
-      "neu": true,
+      "neu": false,
       "kartenposition": {
         "breitengrad": 51.0580659,
         "laengengrad": 13.7725725,
-        "genauigkeit": "Hausnummer gefunden"
-      }
-    },
-    {
-      "id": "RB-IS24-171587324",
-      "titel": "Maisonette-Dachgeschosswohnung ohne Wohnung darüber",
-      "suchbereich": "Johannstadt",
-      "adresse": "Käthe-Kollwitz-Ufer 20, 01307 Dresden",
-      "zimmer": 2,
-      "wohnflaeche_m2": 79.9,
-      "nettokaltmiete_eur": 630,
-      "warmmiete_eur": 900,
-      "bewertung": "eher passend",
-      "begruendung": "Die Wohnung liegt ausdrücklich als Dachgeschoss-Maisonette im 5. und obersten Geschoss. Damit befindet sich keine Wohnung darüber; weitere Nachbarschafts- und Schallschutzangaben fehlen.",
-      "anzahl_wohnungen_mietparteien": "nicht genannt",
-      "wohn_und_geschaeftshaus": "nein",
-      "gewerbeeinheiten": [
-        "nicht genannt"
-      ],
-      "lage_im_gebaeude": "Dachgeschoss, 5. von 5 Geschossen",
-      "eigener_separater_eingang": "nicht genannt",
-      "direkt_angrenzende_wohnungen": "nicht genannt",
-      "schallschutz_ruhezonen": [
-        "nicht genannt"
-      ],
-      "positive_merkmale": [
-        "Dachgeschoss",
-        "keine Wohnung darüber"
-      ],
-      "pruefhinweise": [
-        "Gebäudegröße und Zahl der Mietparteien nicht genannt",
-        "direkt angrenzende Wohnungen nicht genannt",
-        "Schallschutz nicht genannt"
-      ],
-      "anbieter": "von privat",
-      "quelle": "ImmoScout24",
-      "kontakt": "Kontakt über Originalinserat",
-      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/171587324",
-      "status": "aktiv",
-      "abrufdatum": "2026-10-12",
-      "erstmals_gefunden_am": "2026-10-12",
-      "neu": true,
-      "kartenposition": {
-        "breitengrad": 51.0588972,
-        "laengengrad": 13.7645363,
         "genauigkeit": "Hausnummer gefunden"
       }
     },
@@ -797,7 +483,548 @@
       "status": "aktiv",
       "abrufdatum": "2026-10-12",
       "erstmals_gefunden_am": "2026-10-12",
+      "neu": false
+    },
+    {
+      "id": "RB-IW-80dc43e7-8ba0-422f-896b-3457cb56a861",
+      "titel": "3-Zimmer-Wohnung mit Balkon und Aufzug",
+      "suchbereich": "Johannstadt",
+      "adresse": "Holbeinstraße 48, 01307 Dresden",
+      "zimmer": 3,
+      "wohnflaeche_m2": 78.81,
+      "nettokaltmiete_eur": 744.75,
+      "warmmiete_eur": 1020.75,
+      "bewertung": "zu prüfen",
+      "begruendung": "Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "nicht genannt",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Vonovia Kundenservice GmbH",
+      "quelle": "Immowelt",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.immowelt.de/expose/80dc43e7-8ba0-422f-896b-3457cb56a861",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0497916,
+        "laengengrad": 13.7667005,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-IW-3b3391b3-a032-46ac-8429-1bbc505fa7ca",
+      "titel": "2-Zimmer-Wohnung mit Aufzug im 14. Obergeschoss",
+      "suchbereich": "Johannstadt",
+      "adresse": "Holbeinstraße 58, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 56.36,
+      "nettokaltmiete_eur": 468.92,
+      "warmmiete_eur": 665.92,
+      "bewertung": "zu prüfen",
+      "begruendung": "Die Lage im 14. Obergeschoss spricht für ein hohes Wohngebäude und ist für die bevorzugte kleine Wohnform ungünstig. Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "14. Obergeschoss",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Vonovia Kundenservice GmbH",
+      "quelle": "Immowelt",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.immowelt.de/expose/3b3391b3-a032-46ac-8429-1bbc505fa7ca",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0491104,
+        "laengengrad": 13.7691195,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-IW-115a3c50-18f7-4e50-9911-c26c6da46cd5",
+      "titel": "2-Zimmer-Dachgeschosswohnung mit Aufzug",
+      "suchbereich": "Johannstadt",
+      "adresse": "01307 Dresden-Johannstadt-Nord (genaue Adresse nicht genannt)",
+      "zimmer": 2,
+      "wohnflaeche_m2": 47.36,
+      "nettokaltmiete_eur": 625,
+      "warmmiete_eur": 852,
+      "bewertung": "bedingt passend",
+      "begruendung": "Dachgeschosslage ist ausdrücklich genannt; eine darüberliegende Wohnung ist nicht ausgeschlossen. Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "Dachgeschoss",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [
+        "Dachgeschoss"
+      ],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Antje Schmidt Immobilien",
+      "quelle": "Immowelt",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.immowelt.de/expose/115a3c50-18f7-4e50-9911-c26c6da46cd5",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
       "neu": true
+    },
+    {
+      "id": "RB-IS24-151155603",
+      "titel": "3-Zimmer-Dachgeschosswohnung im Quartier MEIN GUENTZ",
+      "suchbereich": "Johannstadt",
+      "adresse": "Elisenstraße 27, 01307 Dresden",
+      "zimmer": 3,
+      "wohnflaeche_m2": 75.05,
+      "nettokaltmiete_eur": 1098,
+      "warmmiete_eur": 1368,
+      "bewertung": "eher passend",
+      "begruendung": "Dachgeschosslage, gemischte Nutzung, dreifach verglaste Fenster und begrünte Ruhezonen sind ausdrücklich genannt. Die Zahl der Mietparteien und direkt angrenzender Wohnungen bleibt offen.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "ja",
+      "gewerbeeinheiten": [
+        "REWE-Supermarkt",
+        "Drogerie",
+        "Bäckerei",
+        "Reisecenter"
+      ],
+      "lage_im_gebaeude": "Dachgeschoss, 6. von 7 Geschossen",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "dreifach verglaste Fenster",
+        "begrünte Ruhezonen im Innenbereich"
+      ],
+      "positive_merkmale": [
+        "Dachgeschoss",
+        "gemischte Nutzung",
+        "dreifach verglaste Fenster",
+        "begrünte Ruhezonen"
+      ],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "DIVARES GmbH & Co. KG",
+      "quelle": "ImmoScout24",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/151155603",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0540667,
+        "laengengrad": 13.7611883,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-KA-3581845939",
+      "titel": "2-Zimmer-Wohnung mit Aufzug und superflacher Dusche",
+      "suchbereich": "Johannstadt",
+      "adresse": "Holbeinstraße 52, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 49.51,
+      "nettokaltmiete_eur": 493,
+      "warmmiete_eur": 666,
+      "bewertung": "zu prüfen",
+      "begruendung": "Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "9. Obergeschoss",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Vonovia SE",
+      "quelle": "Kleinanzeigen",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/schoener-wohnen-praktische-2-zimmer-wohnung-mit-balkon-und-dusche/3581845939-203-28644",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0496023,
+        "laengengrad": 13.7677818,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-KA-3540894565",
+      "titel": "3-Zimmer-Dachgeschosswohnung mit ruhigem Innenhof",
+      "suchbereich": "Johannstadt",
+      "adresse": "Pfotenhauerstraße 76, 01307 Dresden",
+      "zimmer": 3,
+      "wohnflaeche_m2": 85,
+      "nettokaltmiete_eur": 977,
+      "warmmiete_eur": null,
+      "bewertung": "bedingt passend",
+      "begruendung": "Dachgeschoss und ruhiger begrünter Innenhof werden ausdrücklich beschrieben. Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "Dachgeschoss",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "ruhiger begrünter Innenhof laut Inserat"
+      ],
+      "positive_merkmale": [
+        "Dachgeschoss",
+        "ruhiger begrünter Innenhof"
+      ],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "von privat",
+      "quelle": "Kleinanzeigen",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-dachgeschosswohnung-johannstadt/3540894565-203-28644",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0576977,
+        "laengengrad": 13.7732822,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-KA-3587462674",
+      "titel": "2-Zimmer-Erdgeschosswohnung",
+      "suchbereich": "Johannstadt",
+      "adresse": "Dürerstraße 61, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 55.94,
+      "nettokaltmiete_eur": 508,
+      "warmmiete_eur": 704,
+      "bewertung": "bedingt passend",
+      "begruendung": "Die Erdgeschosslage ist positiv. Ein separater Eingang ist nicht genannt. Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "Erdgeschoss",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [
+        "Erdgeschoss",
+        "Isolierverglasung"
+      ],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Vonovia SE",
+      "quelle": "Kleinanzeigen",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/erstbezug-nach-sanierung-guenstig-geschnittene-2-zimmer-wohnung-mit-balkon/3587462674-203-28644",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0522548,
+        "laengengrad": 13.765774,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-KA-3581000077",
+      "titel": "2-Zimmer-Wohnung im 4. Obergeschoss",
+      "suchbereich": "Johannstadt",
+      "adresse": "Zöllnerstraße 7, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 55.94,
+      "nettokaltmiete_eur": 531,
+      "warmmiete_eur": 727,
+      "bewertung": "zu prüfen",
+      "begruendung": "Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "4. Obergeschoss",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [
+        "Isolierverglasung"
+      ],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Vonovia SE",
+      "quelle": "Kleinanzeigen",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/wohnglueck-individuelle-2-zimmer-wohnung-mit-balkon/3581000077-203-28644",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.051942,
+        "laengengrad": 13.7680133,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-KA-3548178145",
+      "titel": "Kleine 2-Zimmer-Wohnung",
+      "suchbereich": "Johannstadt",
+      "adresse": "Dürerstraße 55, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 39.16,
+      "nettokaltmiete_eur": 387,
+      "warmmiete_eur": 524,
+      "bewertung": "zu prüfen",
+      "begruendung": "Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "2. Obergeschoss",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [
+        "Isolierverglasung"
+      ],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Vonovia SE",
+      "quelle": "Kleinanzeigen",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/kleine-gemuetliche-2-zimmer-wohnung-mit-balkon-und-charme/3548178145-203-28644",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0517995,
+        "laengengrad": 13.7656268,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-KA-3555342622",
+      "titel": "2-Zimmer-Wohnung mit Terrasse",
+      "suchbereich": "Johannstadt",
+      "adresse": "Holbeinstraße 7, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 74.27,
+      "nettokaltmiete_eur": 844,
+      "warmmiete_eur": 1099,
+      "bewertung": "bedingt passend",
+      "begruendung": "Die niedrige Lage und Terrasse sind positiv. Ein separater Eingang ist nicht genannt. Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "Hochparterre / als Erdgeschoss inseriert",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [
+        "Terrasse",
+        "Isolierverglasung"
+      ],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Vonovia SE",
+      "quelle": "Kleinanzeigen",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-terrasse-und-einbaukueche/3555342622-203-28644",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0508543,
+        "laengengrad": 13.7618705,
+        "genauigkeit": "Adresse gefunden"
+      }
+    },
+    {
+      "id": "RB-KA-3561248950",
+      "titel": "Terrassenwohnung mit Einbauküche",
+      "suchbereich": "Johannstadt",
+      "adresse": "Pfotenhauerstraße 73, 01307 Dresden",
+      "zimmer": 1,
+      "wohnflaeche_m2": 73.09,
+      "nettokaltmiete_eur": 1270,
+      "warmmiete_eur": 1489,
+      "bewertung": "zu prüfen",
+      "begruendung": "Auf dem Grundstück finden ausdrücklich Bauarbeiten mit möglichen Geräuschentwicklungen statt. Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "Terrassenwohnung; Etage nicht genannt",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [
+        "Terrasse"
+      ],
+      "pruefhinweise": [
+        "Bauarbeiten auf dem Grundstück mit möglichen Geräuschentwicklungen",
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "Freiheit mit Konzept",
+      "quelle": "Kleinanzeigen",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/moderne-wohnung-mit-einbaukueche-und-terasse/3561248950-203-28644",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0581264,
+        "laengengrad": 13.773714,
+        "genauigkeit": "Hausnummer gefunden"
+      }
+    },
+    {
+      "id": "RB-IS24-169999122",
+      "titel": "Zu viele Schuhe? Gibt’s nicht! Ankleide mit 2-Zimmer-Wohnung",
+      "suchbereich": "Johannstadt",
+      "adresse": "Dürerstraße 104, 01307 Dresden",
+      "zimmer": 2,
+      "wohnflaeche_m2": 64.24,
+      "nettokaltmiete_eur": 899,
+      "warmmiete_eur": 1117,
+      "bewertung": "bedingt passend",
+      "begruendung": "Erdgeschosslage und Südterrasse sind ausdrücklich genannt. Ein separater Eingang ist nicht genannt. Gebäudegröße, Zahl der direkt angrenzenden Wohnungen, Eingangssituation und Schallschutz sind nicht ausreichend beschrieben.",
+      "anzahl_wohnungen_mietparteien": "nicht genannt",
+      "wohn_und_geschaeftshaus": "unklar",
+      "gewerbeeinheiten": [
+        "nicht genannt"
+      ],
+      "lage_im_gebaeude": "Erdgeschoss, 0 von 6 Geschossen",
+      "eigener_separater_eingang": "nicht genannt",
+      "direkt_angrenzende_wohnungen": "nicht genannt",
+      "schallschutz_ruhezonen": [
+        "nicht genannt"
+      ],
+      "positive_merkmale": [
+        "Erdgeschoss",
+        "Terrasse"
+      ],
+      "pruefhinweise": [
+        "Zahl der Mietparteien nicht genannt",
+        "direkt angrenzende Wohnungen nicht genannt",
+        "separater Eingang nicht genannt",
+        "Schallschutz innerhalb des Gebäudes nicht genannt"
+      ],
+      "anbieter": "iKonzept24",
+      "quelle": "ImmoScout24",
+      "kontakt": "Kontakt über Originalinserat",
+      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/169999122",
+      "status": "aktiv",
+      "abrufdatum": "2026-12-02",
+      "erstmals_gefunden_am": "2026-12-02",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0507489,
+        "laengengrad": 13.7746825,
+        "genauigkeit": "Adresse gefunden"
+      }
     }
   ]
 }

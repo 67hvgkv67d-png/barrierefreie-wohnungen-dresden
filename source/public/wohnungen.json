@@ -28,7 +28,8 @@
         "genauigkeit": "Adresse gefunden"
       },
       "neu": false,
-      "hinweis": "Ein Aufzug allein belegt keine Barrierefreiheit; stufenloser Zugang und Schwellen sind nicht beschrieben und müssen geprüft werden."
+      "hinweis": "Ein Aufzug allein belegt keine Barrierefreiheit; stufenloser Zugang und Schwellen sind nicht beschrieben und müssen geprüft werden.",
+      "verfuegbarkeit": "anfragbar"
     },
     {
       "id": "IW-44645dbe-9080-4005-90a7-cee52e6c046a",
@@ -57,7 +58,8 @@
         "genauigkeit": "Adresse gefunden"
       },
       "neu": false,
-      "hinweis": "Nur temporäres Wohnen für Studierende, Auszubildende oder Praktikant:innen. Ein Aufzug allein belegt keine Barrierefreiheit; stufenloser Zugang und Schwellen sind nicht beschrieben und müssen geprüft werden."
+      "hinweis": "Nur temporäres Wohnen für Studierende, Auszubildende oder Praktikant:innen. Ein Aufzug allein belegt keine Barrierefreiheit; stufenloser Zugang und Schwellen sind nicht beschrieben und müssen geprüft werden.",
+      "verfuegbarkeit": "unklar"
     },
     {
       "id": "IS24-170609322",
@@ -86,30 +88,8 @@
         "genauigkeit": "Adresse gefunden"
       },
       "neu": false,
-      "hinweis": "Aufzug und Dusche sind ausdrücklich genannt. Ein stufenloser Wohnungszugang und weitere Barrierefreiheitsmerkmale sind nicht beschrieben und müssen geprüft werden."
-    },
-    {
-      "id": "KA-3528527424",
-      "titel": "Möblierte 1-Raum-Wohnung im Neubau mit Aufzug",
-      "stadtteil": "Johannstadt-Nord",
-      "adresse": "Pfotenhauerstraße, 01307 Dresden (Hausnummer nicht genannt)",
-      "zimmer": 1,
-      "wohnflaeche_m2": 28,
-      "nettokaltmiete_eur": 338,
-      "warmmiete_eur": 520,
-      "notwendige_personenzahl_nach_kdu_limit": 1,
-      "wbs": "unklar",
-      "barriereangaben": [
-        "Aufzug"
-      ],
-      "bewertung": "möglicherweise geeignet",
-      "anbieter": "von privat",
-      "quelle": "Kleinanzeigen",
-      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/moebl-1-raum-wohnung-balkon-naehe-uniklinikum-furnished-studio/3528527424-203-28644",
-      "abrufdatum": "2026-12-03",
-      "erstmals_gefunden_am": "2026-10-07",
-      "neu": false,
-      "hinweis": "Ein Aufzug ist ausdrücklich genannt. Angeboten werden Vertragsübernahme oder langfristige Untermiete; Hausnummer und weitere Zugänglichkeitsmerkmale sind nicht genannt."
+      "hinweis": "Aufzug und Dusche sind ausdrücklich genannt. Ein stufenloser Wohnungszugang und weitere Barrierefreiheitsmerkmale sind nicht beschrieben und müssen geprüft werden.",
+      "verfuegbarkeit": "anfragbar"
     },
     {
       "id": "KA-3489218176",
@@ -129,10 +109,11 @@
       "anbieter": "von privat / Vermieter Vonovia",
       "quelle": "Kleinanzeigen",
       "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht/3489218176-203-28644",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-10-07",
       "erstmals_gefunden_am": "2026-10-07",
       "neu": false,
-      "hinweis": "Ein Aufzug ist ausdrücklich genannt. Das Inserat nennt ein zehnstöckiges Gebäude; Hausnummer, stufenloser Zugang und weitere Barrierefreiheitsmerkmale sind nicht beschrieben."
+      "hinweis": "Ein Aufzug ist ausdrücklich genannt. Das Inserat nennt ein zehnstöckiges Gebäude; Hausnummer, stufenloser Zugang und weitere Barrierefreiheitsmerkmale sind nicht beschrieben.",
+      "verfuegbarkeit": "unklar"
     },
     {
       "id": "IW-80dc43e7-8ba0-422f-896b-3457cb56a861",
@@ -162,7 +143,8 @@
         "breitengrad": 51.0497916,
         "laengengrad": 13.7667005,
         "genauigkeit": "Hausnummer gefunden"
-      }
+      },
+      "verfuegbarkeit": "unklar"
     },
     {
       "id": "IW-3b3391b3-a032-46ac-8429-1bbc505fa7ca",
@@ -192,7 +174,8 @@
         "breitengrad": 51.0491104,
         "laengengrad": 13.7691195,
         "genauigkeit": "Hausnummer gefunden"
-      }
+      },
+      "verfuegbarkeit": "unklar"
     },
     {
       "id": "IW-115a3c50-18f7-4e50-9911-c26c6da46cd5",
@@ -215,7 +198,8 @@
       "abrufdatum": "2026-12-02",
       "erstmals_gefunden_am": "2026-12-02",
       "neu": false,
-      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen."
+      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
+      "verfuegbarkeit": "unklar"
     },
     {
       "id": "IS24-151155603",
@@ -243,7 +227,8 @@
         "breitengrad": 51.0540667,
         "laengengrad": 13.7611883,
         "genauigkeit": "Hausnummer gefunden"
-      }
+      },
+      "verfuegbarkeit": "anfragbar"
     },
     {
       "id": "KA-3581845939",
@@ -273,7 +258,8 @@
         "breitengrad": 51.0496023,
         "laengengrad": 13.7677818,
         "genauigkeit": "Hausnummer gefunden"
-      }
+      },
+      "verfuegbarkeit": "anfragbar"
     },
     {
       "id": "GCP-5131-00451-001-0001",
@@ -303,7 +289,8 @@
         "breitengrad": 51.0415802,
         "laengengrad": 13.6666166,
         "genauigkeit": "Hausnummer gefunden"
-      }
+      },
+      "verfuegbarkeit": "anfragbar"
     },
     {
       "id": "KA-3555342622",
@@ -333,7 +320,8 @@
         "breitengrad": 51.0508543,
         "laengengrad": 13.7618705,
         "genauigkeit": "Adresse gefunden"
-      }
+      },
+      "verfuegbarkeit": "anfragbar"
     },
     {
       "id": "KA-3588135762",
@@ -362,7 +350,8 @@
         "breitengrad": 51.0499049,
         "laengengrad": 13.7660379,
         "genauigkeit": "Hausnummer gefunden"
-      }
+      },
+      "verfuegbarkeit": "anfragbar"
     },
     {
       "id": "IS24-172260680",
@@ -390,7 +379,8 @@
         "breitengrad": 51.0449746,
         "laengengrad": 13.7609893,
         "genauigkeit": "Hausnummer gefunden"
-      }
+      },
+      "verfuegbarkeit": "anfragbar"
     },
     {
       "id": "KA-3517510037",
@@ -418,7 +408,33 @@
         "breitengrad": 51.0484869,
         "laengengrad": 13.6522797,
         "genauigkeit": "Hausnummer gefunden"
-      }
+      },
+      "verfuegbarkeit": "unklar"
+    },
+    {
+      "id": "IS24-173066349",
+      "titel": "Möbliertes 1-Zimmer-Apartment mit Aufzug und Dachterrasse",
+      "stadtteil": "Johannstadt-Nord",
+      "adresse": "Arnoldstraße 20, 01307 Dresden",
+      "zimmer": 1,
+      "wohnflaeche_m2": 33.1,
+      "nettokaltmiete_eur": 450,
+      "warmmiete_eur": 650,
+      "notwendige_personenzahl_nach_kdu_limit": 1,
+      "wbs": "unklar",
+      "barriereangaben": [
+        "Personenaufzug",
+        "Stufenloser Zugang"
+      ],
+      "bewertung": "möglicherweise geeignet",
+      "anbieter": "mietPunkt",
+      "quelle": "ImmoScout24",
+      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/173066349",
+      "abrufdatum": "2026-12-03",
+      "verfuegbarkeit": "anfragbar",
+      "erstmals_gefunden_am": "2026-12-03",
+      "neu": true,
+      "hinweis": "Laut Inserat erst ab 01.12.2027 beziehbar. Bezugsdatum und konkrete Zugänglichkeit beim Anbieter erfragen."
     }
   ]
 }

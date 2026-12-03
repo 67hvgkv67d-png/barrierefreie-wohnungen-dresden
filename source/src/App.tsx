@@ -18,7 +18,7 @@ const decimal = new Intl.NumberFormat("de-DE", {
   maximumFractionDigits: 2,
 });
 
-const appVersion = "2026.12.03.1";
+const appVersion = "2026.12.03.2";
 
 type DistrictFilter = "alle" | "Johannstadt" | "Gorbitz";
 type DistrictName = Exclude<DistrictFilter, "alle">;
@@ -710,15 +710,27 @@ function PrintSheet({
   );
 }
 
+function getBerlinDate() {
+  const parts = new Intl.DateTimeFormat("en", {
+    timeZone: "Europe/Berlin", year: "numeric", month: "2-digit", day: "2-digit",
+  }).formatToParts(new Date());
+  const part = (name: string) => parts.find(({ type }) => type === name)?.value;
+  return `${part("year")}-${part("month")}-${part("day")}`;
+}
+
 export default function Home() {
+  const [berlinDate, setBerlinDate] = useState(getBerlinDate);
+  const initialFilter = new URLSearchParams(window.location.search);
+  const requestedDistrict = initialFilter.get("stadtteil");
+  const requestedPersons = initialFilter.get("personen");
   const [daten, setDaten] = useState<Wohnungsdaten>({
     aktualisiert_am: "",
     wohnungen: [],
   });
   const [loadError, setLoadError] = useState(false);
   const [query, setQuery] = useState("");
-  const [district, setDistrict] = useState<DistrictFilter>("alle");
-  const [persons, setPersons] = useState("alle");
+  const [district, setDistrict] = useState<DistrictFilter>(requestedDistrict === "Johannstadt" || requestedDistrict === "Gorbitz" ? requestedDistrict : "alle");
+  const [persons, setPersons] = useState(requestedPersons && /^[1-9]$/.test(requestedPersons) ? requestedPersons : "alle");
   const [rating, setRating] = useState<RatingFilter>("alle");
   const [wbs, setWbs] = useState("alle");
   const [sort, setSort] = useState<SortMode>("kdu");
@@ -727,21 +739,44 @@ export default function Home() {
   const [hiddenIds, setHiddenIds] = useState<Set<string>>(new Set());
   const [notes, setNotes] = useState<Record<string, string>>({});
   const [hydrated, setHydrated] = useState(false);
-  const [showUnverified, setShowUnverified] = useState(false);
-  const unverifiedCount = daten.wohnungen.filter((wohnung) => wohnung.abrufdatum !== daten.aktualisiert_am).length;
+  const ageInDays = (Date.parse(berlinDate) - Date.parse(daten.aktualisiert_am)) / 86_400_000;
+  const isStale = Boolean(daten.aktualisiert_am) && !(ageInDays >= 0 && ageInDays <= 7);
   const wohnungen = useMemo(
-    () => daten.wohnungen.filter((wohnung) => showUnverified || wohnung.abrufdatum === daten.aktualisiert_am),
-    [daten, showUnverified],
+    () => isStale ? [] : daten.wohnungen.filter((wohnung) =>
+      wohnung.verfuegbarkeit === "anfragbar" && wohnung.abrufdatum === daten.aktualisiert_am),
+    [daten, isStale],
   );
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}wohnungen.json`, { cache: "no-cache" })
-      .then((response) => {
+    const controller = new AbortController();
+    let latestRequest = 0;
+    async function refresh() {
+      const currentRequest = ++latestRequest;
+      setBerlinDate(getBerlinDate());
+      try {
+        const response = await fetch(
+          `${import.meta.env.BASE_URL}wohnungen.json?prüfung=${Date.now()}`,
+          { cache: "no-store", signal: controller.signal },
+        );
         if (!response.ok) throw new Error("Wohnungsdaten konnten nicht geladen werden.");
-        return response.json() as Promise<Wohnungsdaten>;
-      })
-      .then(setDaten)
-      .catch(() => setLoadError(true));
+        const payload = (await response.json()) as Wohnungsdaten;
+        if (controller.signal.aborted || currentRequest !== latestRequest) return;
+        setDaten(payload);
+        setLoadError(false);
+      } catch {
+        if (controller.signal.aborted || currentRequest !== latestRequest) return;
+        setDaten({ aktualisiert_am: "", wohnungen: [] });
+        setLoadError(true);
+      }
+    }
+    void refresh();
+    window.addEventListener("focus", refresh);
+    const timer = window.setInterval(refresh, 15 * 60 * 1000);
+    return () => {
+      controller.abort();
+      window.removeEventListener("focus", refresh);
+      window.clearInterval(timer);
+    };
   }, []);
 
   useEffect(() => {
@@ -802,11 +837,10 @@ export default function Home() {
   const gorbitzCount = wohnungen.filter(
     (wohnung) => districtName(wohnung.stadtteil) === "Gorbitz",
   ).length;
-  const personOptions = [...new Set(
-    wohnungen.map(
-      (wohnung) => wohnung.notwendige_personenzahl_nach_kdu_limit,
-    ),
-  )].sort((a, b) => a - b);
+  const personOptions = [...new Set([
+    ...wohnungen.map((wohnung) => wohnung.notwendige_personenzahl_nach_kdu_limit),
+    ...(persons === "alle" ? [] : [Number(persons)]),
+  ])].sort((a, b) => a - b);
   const visibleWohnungen = useMemo(() => {
     const search = query.trim().toLocaleLowerCase("de-DE");
 
@@ -897,7 +931,6 @@ export default function Home() {
     setRating("alle");
     setWbs("alle");
     setSort("kdu");
-    setShowUnverified(false);
   }
 
   function updateNote(id: string, note: string) {
@@ -1121,12 +1154,6 @@ export default function Home() {
             </button>
           </div>
 
-          {daten.wohnungen.some((wohnung) => wohnung.abrufdatum !== daten.aktualisiert_am) && (
-            <label className="unverified-filter">
-              <input type="checkbox" checked={showUnverified} onChange={(event) => setShowUnverified(event.target.checked)} />
-              Auch Angebote anzeigen, die beim letzten Durchlauf nicht bestätigt wurden
-            </label>
-          )}
           <div className="filter-grid">
             <label className="search-field">
               <span>Suche</span>
@@ -1211,12 +1238,13 @@ export default function Home() {
               <button type="button" className="text-button" onClick={resetFilters}>
                 Filter zurücksetzen
               </button>
-              <button type="button" className="data-button" onClick={downloadCsv}>
+              <button type="button" className="data-button" onClick={downloadCsv} disabled={!exportWohnungen.length}>
                 Daten für Excel
               </button>
               <button
                 type="button"
                 className="print-button"
+                disabled={!exportWohnungen.length}
                 onClick={() => window.print()}
               >
                 Gefilterte Liste drucken / als PDF speichern
@@ -1245,10 +1273,11 @@ export default function Home() {
             <span aria-hidden="true">0</span>
             <h3>Keine passenden Angebote</h3>
             <p>
-              Passe die Filter an
-              {view === "ausgeblendet"
-                ? " oder wechsle zurück zur aktiven Liste."
-                : "."}
+              {isStale
+                ? "Die letzte Prüfung liegt mehr als eine Woche zurück. Bis zur nächsten Prüfung werden keine Angebote angezeigt."
+                : view === "ausgeblendet"
+                  ? "Wechsle zurück zur aktiven Liste."
+                  : "Für diese Filter ist derzeit kein anfragbares Direktinserat bestätigt."}
             </p>
             <button type="button" onClick={resetFilters}>
               Filter zurücksetzen
@@ -1263,9 +1292,7 @@ export default function Home() {
             <span>01</span>
             <h2>Direkt verlinkt</h2>
             <p>
-              Jedes Angebot nennt Quelle, Anbieter und Original-Link. Beim
-              Abruf nicht erreichbare Inserate und Tauschwohnungen werden
-              nicht in die aktive Liste übernommen.
+              Jedes Angebot nennt Quelle, Anbieter und Original-Link. Die Liste zeigt nur Inserate, die beim letzten Durchlauf als anfragbar geprüft wurden, für höchstens sieben Tage. Die Vergabe kann sich seitdem ändern.
             </p>
           </div>
           <div>

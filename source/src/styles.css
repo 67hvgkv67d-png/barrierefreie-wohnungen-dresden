@@ -642,14 +642,6 @@ a {
   color: var(--ink);
 }
 
-.unverified-filter {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  padding: 14px 20px 0;
-  font-size: 13px;
-}
-
 .filter-grid {
   display: grid;
   grid-template-columns: 1.6fr repeat(5, minmax(130px, 1fr));

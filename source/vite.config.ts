@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-const assetVersion = "20261203-1";
+const assetVersion = "20261203-2";
 
 export default defineConfig({
   plugins: [

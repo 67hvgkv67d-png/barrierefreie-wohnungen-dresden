@@ -1,5 +1,5 @@
 {
-  "aktualisiert_am": "2026-12-03",
+  "aktualisiert_am": "2026-12-07",
   "wohnungen": [
     {
       "id": "IS24-169999122",
@@ -20,7 +20,7 @@
       "anbieter": "iKonzept24",
       "quelle": "ImmoScout24",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/169999122",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "erstmals_gefunden_am": "2026-08-19",
       "kartenposition": {
         "breitengrad": 51.0507489,
@@ -80,7 +80,7 @@
       "anbieter": "Drecasa GmbH",
       "quelle": "ImmoScout24",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/170609322",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "erstmals_gefunden_am": "2026-09-30",
       "kartenposition": {
         "breitengrad": 51.0558594,
@@ -88,7 +88,7 @@
         "genauigkeit": "Adresse gefunden"
       },
       "neu": false,
-      "hinweis": "Aufzug und Dusche sind ausdrücklich genannt. Ein stufenloser Wohnungszugang und weitere Barrierefreiheitsmerkmale sind nicht beschrieben und müssen geprüft werden.",
+      "hinweis": "Aufzug und Dusche sind ausdrücklich genannt. Ein stufenloser Wohnungszugang und weitere Barrierefreiheitsmerkmale sind nicht beschrieben und müssen geprüft werden. Einzug laut Inserat ab 01.01.2027.",
       "verfuegbarkeit": "anfragbar"
     },
     {
@@ -219,7 +219,7 @@
       "anbieter": "DIVARES GmbH & Co. KG",
       "quelle": "ImmoScout24",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/151155603",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "erstmals_gefunden_am": "2026-12-02",
       "neu": false,
       "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
@@ -250,10 +250,10 @@
       "anbieter": "Vonovia SE",
       "quelle": "Kleinanzeigen",
       "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/schoener-wohnen-praktische-2-zimmer-wohnung-mit-balkon-und-dusche/3581845939-203-28644",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "erstmals_gefunden_am": "2026-12-02",
       "neu": false,
-      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
+      "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen. Einzug laut Inserat ab 27.02.2027.",
       "kartenposition": {
         "breitengrad": 51.0496023,
         "laengengrad": 13.7677818,
@@ -281,7 +281,7 @@
       "anbieter": "Grand City Property",
       "quelle": "GCP",
       "direkte_inserats_url": "https://www.grandcityproperty.de/mieten/wohnungssuche/dresden/altgorbitzer-ring-10/5131_00451_001_0001",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "erstmals_gefunden_am": "2026-12-02",
       "neu": false,
       "hinweis": "Inseratsangaben; Zugang, Schwellen und individuelle Eignung vor Ort prüfen.",
@@ -312,10 +312,10 @@
       "anbieter": "Vonovia SE",
       "quelle": "Kleinanzeigen",
       "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-terrasse-und-einbaukueche/3555342622-203-28644",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "erstmals_gefunden_am": "2026-12-02",
       "neu": false,
-      "hinweis": "Hochparterre, barrierearmes Gebäude und bodengleiche Dusche ausdrücklich genannt; Zugang vor Ort prüfen.",
+      "hinweis": "Hochparterre, barrierearmes Gebäude und bodengleiche Dusche ausdrücklich genannt; Zugang vor Ort prüfen. Einzug laut aktuellem Inserat ab 14.12.2026.",
       "kartenposition": {
         "breitengrad": 51.0508543,
         "laengengrad": 13.7618705,
@@ -342,9 +342,9 @@
       "anbieter": "Vonovia SE",
       "quelle": "Kleinanzeigen",
       "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliche-3-zimmer-wohnung-mit-balkon-sucht-mieter/3588135762-203-28644",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "erstmals_gefunden_am": "2026-12-03",
-      "neu": true,
+      "neu": false,
       "hinweis": "Verfügbar ab 26.01.2027. Das Inserat nennt eine Badewanne. Stufen und Schwellen bitte prüfen.",
       "kartenposition": {
         "breitengrad": 51.0499049,
@@ -371,9 +371,9 @@
       "anbieter": "von privat",
       "quelle": "ImmoScout24",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/172260680",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "erstmals_gefunden_am": "2026-12-03",
-      "neu": true,
+      "neu": false,
       "hinweis": "647 € zuzüglich Heizkosten. Einzug laut Inserat ab 25.12.2026 oder nach Absprache. Die Küche muss übernommen werden. Stufen und Schwellen bitte prüfen.",
       "kartenposition": {
         "breitengrad": 51.0449746,
@@ -402,7 +402,7 @@
       "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-1-zimmer-wohnung-in-dresden-mit-naturblick/3517510037-203-3840",
       "abrufdatum": "2026-12-03",
       "erstmals_gefunden_am": "2026-12-03",
-      "neu": true,
+      "neu": false,
       "hinweis": "Nachmietgesuch; die Vergabe muss die Genossenschaft bestätigen. Das Inserat nennt eine Badewanne. Stufen und Schwellen bitte prüfen.",
       "kartenposition": {
         "breitengrad": 51.0484869,
@@ -430,11 +430,66 @@
       "anbieter": "mietPunkt",
       "quelle": "ImmoScout24",
       "direkte_inserats_url": "https://www.immobilienscout24.de/expose/173066349",
-      "abrufdatum": "2026-12-03",
+      "abrufdatum": "2026-12-07",
       "verfuegbarkeit": "anfragbar",
       "erstmals_gefunden_am": "2026-12-03",
-      "neu": true,
+      "neu": false,
       "hinweis": "Laut Inserat erst ab 01.12.2027 beziehbar. Bezugsdatum und konkrete Zugänglichkeit beim Anbieter erfragen."
+    },
+    {
+      "id": "IS24-105156128",
+      "titel": "2-Zimmer-Wohnung mit Aufzug, Einbauküche und Elbhangblick",
+      "stadtteil": "Johannstadt-Nord",
+      "adresse": "01307 Dresden-Johannstadt-Nord (genaue Adresse nicht genannt)",
+      "zimmer": 2,
+      "wohnflaeche_m2": 56,
+      "nettokaltmiete_eur": 672,
+      "warmmiete_eur": 812,
+      "wbs": "unklar",
+      "barriereangaben": [
+        "Personenaufzug"
+      ],
+      "bewertung": "möglicherweise geeignet",
+      "anbieter": "von privat",
+      "quelle": "ImmoScout24",
+      "direkte_inserats_url": "https://www.immobilienscout24.de/expose/105156128",
+      "hinweis": "Laut Inserat seit 15.11.2026 beziehbar. Ein Aufzug ist genannt; stufenloser Zugang und Schwellen sind nicht belegt. Tiefgaragenstellplatz zusätzlich 100 € monatlich; Konditionen beim Anbieter klären.",
+      "notwendige_personenzahl_nach_kdu_limit": 2,
+      "verfuegbarkeit": "anfragbar",
+      "abrufdatum": "2026-12-07",
+      "erstmals_gefunden_am": "2026-12-07",
+      "neu": true
+    },
+    {
+      "id": "KA-3588890437",
+      "titel": "3-Zimmer-Wohnung im 1. Obergeschoss mit Einbauküche",
+      "stadtteil": "Gorbitz-Nord/Neu-Omsewitz",
+      "adresse": "Harthaer Straße 68, 01169 Dresden",
+      "zimmer": 3,
+      "wohnflaeche_m2": 64.27,
+      "nettokaltmiete_eur": 455,
+      "warmmiete_eur": 702,
+      "wbs": "unklar",
+      "barriereangaben": [
+        "barrierearmer Zugang",
+        "barrierearme Gestaltung der Innenräume",
+        "Personenaufzug (im gemeinsamen Beschreibungstext genannt)"
+      ],
+      "bewertung": "möglicherweise geeignet",
+      "anbieter": "Grand City Property",
+      "quelle": "Kleinanzeigen",
+      "direkte_inserats_url": "https://www.kleinanzeigen.de/s-anzeige/alles-was-das-begehrt-3-zimmer-wohnung-im-1-og-mit-einbaukueche-/3588890437-203-3840",
+      "hinweis": "Bezug nach Vereinbarung. Die Beschreibung nennt Personenaufzug/barrierearmen Zugang und barrierearme Innenräume gemeinsam; die konkrete Ausführung und Schwellen sind zu prüfen. Badewanne genannt. Anbieter-Objekt-ID: 5037/00268/007/0096.",
+      "notwendige_personenzahl_nach_kdu_limit": 2,
+      "verfuegbarkeit": "anfragbar",
+      "abrufdatum": "2026-12-07",
+      "erstmals_gefunden_am": "2026-12-07",
+      "neu": true,
+      "kartenposition": {
+        "breitengrad": 51.0488057,
+        "laengengrad": 13.6530155,
+        "genauigkeit": "Adresse gefunden"
+      }
     }
   ]
 }
